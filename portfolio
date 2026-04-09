@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Deesha Tokas | Portfolio</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI';
+            background: linear-gradient(to right, #6a11cb, #2575fc);
+            color: white;
+        }
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 30px;
+        }
+        .card {
+            background: white;
+            color: black;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 15px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        h1 {
+            font-size: 40px;
+        }
+        h2 {
+            color: #2575fc;
+        }
+        ul {
+            padding-left: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>Deesha Tokas</h1>
+    <p>Aspiring Software Engineer | C++ | DSA Enthusiast</p>
+
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            I am passionate about Data Structures, problem-solving, and building efficient solutions.
+            Currently focused on improving my coding and software development skills.
+        </p>
+    </div>
+
+    <div class="card">
+        <h2>Skills</h2>
+        <ul>
+            <li>C++</li>
+            <li>Data Structures & Algorithms</li>
+            <li>Object-Oriented Programming</li>
+            <li>Basic Web Development</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Projects</h2>
+        <ul>
+            <li>Library Management System (Linked List)</li>
+            <li>Banking System using OOP</li>
+            <li>Sorting Algorithms Implementation</li>
+        </ul>
+    </div>
+
+    <div class="card">
+        <h2>Education</h2>
+        <p>B.E. Computer Science</p>
+    </div>
+
+    <div class="card">
+        <h2>Contact</h2>
+        <p>Email: your@email.com</p>
+        <p>Phone: **********</p>
+    </div>
+</div>
+
+</body>
+</html>
